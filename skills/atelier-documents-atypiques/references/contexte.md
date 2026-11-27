@@ -41,6 +41,17 @@ Trois voix : un titre, un texte, un registre chiffré.
 
 Toujours vérifier que la police est installée ou embarquée. Si la demande impose une police, elle prime sur cette liste.
 
-## 4. Exigences de la personne
+## 4. Disposition
 
-Si la personne demande une couleur ou une police, elle est appliquée, même si elle ne correspond pas à la liste. Le document indique alors que le choix vient de la demande.
+Le ton et le public décident de la disposition, pas une règle fixe :
+
+- **Technique ou procédural** : dense, repères numérotés, commandes isolées.
+- **Narratif ou culturel** : aéré, une seule trajectoire de lecture, marges larges.
+- **Institutionnel** : symétrie, en-tête discret, peu d'ornement.
+- **Ludique ou jeune public** : grands blocs, peu de texte par bloc, illustrations en grand.
+
+Voir `grille.md` pour les valeurs de départ.
+
+## 5. Exigences de la personne
+
+Si la personne demande une couleur, une police ou une disposition, elle est appliquée, même si elle ne correspond pas à ces listes. Le document indique alors que le choix vient de la demande.

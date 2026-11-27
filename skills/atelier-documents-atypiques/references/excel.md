@@ -1,14 +1,14 @@
 # Excel (.xlsx)
 
-Excel reste une grille par nature. On ne cache pas la grille : on la rend invisible à l'œil sans la supprimer.
+Excel est une grille par nature. Le choix est de savoir si cette grille doit se voir ou non, selon le contexte.
 
-- **Quadrillage désactivé** : vue « Affichage normal » sans lignes de grille.
-- **Pas de bordure de tableau.** Les séparations sont faites par des espaces (colonnes vides étroites de 2 à 3 caractères) et par un fond teinté alterné très léger, jamais par des traits.
-- **Fusions de cellules** pour créer des blocs : un titre sur trois colonnes, une valeur clé sur deux lignes.
-- **En-têtes** : pas de fond sombre. Texte en capitales espacées, couleur d'accent, police de titre.
-- **Chiffres** : police monospace (JetBrains Mono ou IBM Plex Mono), alignés à droite, séparateur de milliers.
-- **Graphiques** : un seul graphique par feuille, sans légende de quadrillage, couleurs de la palette, titre en police de titre.
-- **Feuille « Lecture »** en première position : un résumé en texte, sans données brutes.
-- **Mise en forme conditionnelle** : utilisée pour un seul signal (par exemple un chiffre qui dépasse un seuil), jamais en arc-en-ciel.
+- **Quadrillage** : masqué si le contenu se lit comme un document, visible si la feuille sert à saisir ou à comparer.
+- **Bordures** : par défaut, les séparations se font par des espaces ou un fond teinté très léger. Un trait se justifie si la lecture l'exige.
+- **Fusions de cellules** : pour créer des blocs (un titre sur plusieurs colonnes, une valeur clé sur deux lignes), quand la feuille est lue, pas quand elle est triée ou filtrée.
+- **En-têtes** : leur style suit le contexte (couleur, police, casse). Un fond sombre n'est pas un défaut.
+- **Chiffres** : police choisie selon le contexte (monospace pour un registre technique, sinon une police de texte), alignés à droite, séparateur de milliers.
+- **Graphiques** : un seul graphique par feuille si la feuille est lue, couleurs et titre selon le contexte.
+- **Feuille de lecture** en première position : un résumé en texte, sans données brutes.
+- **Mise en forme conditionnelle** : un seul signal à la fois (par exemple un seuil dépassé), jamais en arc-en-ciel sauf si le sujet l'exige.
 
-Contrôle : ouvrir le fichier en PDF via LibreOffice (`soffice --headless --convert-to pdf`) et vérifier que les feuilles restent lisibles sans quadrillage.
+Contrôle : ouvrir le fichier en PDF via LibreOffice (`soffice --headless --convert-to pdf`) et vérifier que les feuilles restent lisibles.

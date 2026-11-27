@@ -1,9 +1,23 @@
-# Grille et rythme
+# Disposition : relative au contexte
 
-- **Unité** : 8 pt. Tous les espaces, marges et hauteurs sont des multiples de 8.
-- **Marges** : asymétriques. Marge intérieure 20 mm, marge extérieure 28 mm, marge haute 24 mm, marge basse 32 mm.
-- **Colonne de notes** : une colonne étroite (environ 30 % de la largeur) réservée aux index, dates, légendes et renvois. Le texte principal occupe les 70 % restants. Conséquence : les commandes longues passent sur deux ou trois lignes ; c'est acceptable, à condition de couper proprement après un espace ou un tiret.
-- **Polices** : avant d'écrire un document, vérifier chaque police avec `fc-list | grep -i "nom"`. Si une police manque, la remplacer par une police installée et le noter dans la marge du document. Les polices d'exemple des références ne sont pas installées sur un Linux standard.
-- **Repères** : une barre verticale fine (0,5 pt) dans la marge intérieure, pour évoquer une planche de travail.
-- **Numérotation** : chaque section commence par un numéro de planche (« Planche 03 ») en grand corps, dans la marge.
-- **Vide** : un espace blanc est volontaire. Ne jamais le combler par une image de remplissage.
+Aucune valeur de cette page n'est une règle. Ce sont des points de départ. Chaque document choisit sa disposition à partir du contexte noté (voir `contexte.md`).
+
+## Ce qui se décide pour chaque document
+
+- **Densité** : dense pour un public technique qui cherche une information, aéré pour un lecteur qui prend son temps, très vide pour un effet d'affiche.
+- **Marges et proportions** : symétriques pour un document formel, asymétriques pour un carnet ou une planche, serrées pour une fiche de référence.
+- **Repères** : numéros, index, légendes en marge seulement si le document est consulté par endroits (guide, catalogue). Un récit suivi n'en a pas besoin.
+- **Rythme** : une base multiple de 8 pt garde la cohérence, mais elle se règle selon la taille du texte et le format, pas par principe.
+- **Ordre de lecture** : une seule trajectoire claire, du haut vers le bas en général. Un changement de sens doit être signalé.
+- **Vide** : un espace blanc se garde s'il sert la lecture. Il ne se remplit jamais par une image de remplissage.
+
+## Pour l'exemple
+
+- Un guide de procédure : marge de lecture régulière, commandes isolées, repères numérotés.
+- Un carnet d'expérimentation : marge large, notes à côté du texte, numéros de séquence.
+- Un dossier institutionnel : symétrie, en-tête discret, pas de marge décorative.
+- Une fiche pédagogique ludique : grands blocs, peu de texte par bloc, illustrations en grand.
+
+## Polices
+
+Vérifier chaque police avant écriture : `fc-list | grep -i "nom"`. Une police absente est remplacée par une police installée, et le document le note. Le choix de polices suit `contexte.md`, section 3.

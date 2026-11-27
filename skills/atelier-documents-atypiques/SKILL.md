@@ -21,6 +21,19 @@ Les formes possibles sont nombreuses : planche d'atelier, carnet de laboratoire,
 3. **Hiérarchie par échelle, pas par couleur** : un très grand chiffre ou un mot-titre sert de repère, le texte reste sobre. La couleur ne sert qu'à coder un sens, jamais à décorer.
 4. **Trois voix typographiques** : un titre à caractère, un texte courant lisible, un registre chiffré. Les polices sont choisies selon le contexte (voir `references/contexte.md`), jamais par défaut. Un registre formel reste possible si le sujet ou la demande l'exige ; il doit alors être choisi, pas subi.
 
+## Tout est relatif au contexte
+
+Ce qui suit se décide pour chaque document, pas une fois pour toutes :
+
+- **Forme** : carnet, affiche, dossier sobre, fiche ludique, rapport épuré.
+- **Disposition** : densité, marges, repères, ordre de lecture (`references/grille.md`).
+- **Polices** : titre, texte, registre chiffré (`references/contexte.md`, section 3).
+- **Couleurs** : fond, encre, accents (section suivante).
+- **Format et mise en page** : Word, Excel, PowerPoint, PDF, chacun selon le contenu.
+- **Animations** : nulles, sobres ou marquées selon le ton (`references/powerpoint.md`).
+
+Les valeurs données dans les fichiers de référence sont des points de départ. Les règles techniques (titres stylés, listes natives, contrôle PDF) restent fixes ; les choix esthétiques ne le sont pas.
+
 ## Couleurs : tirées du contexte, jamais par défaut
 
 Il n'existe pas de palette fixe. Chaque document a sa palette, dérivée de trois sources, dans cet ordre de priorité :
@@ -50,7 +63,7 @@ Règles de construction :
 
 ## Ce qu'il ne faut pas faire
 
-- Pas de tableau, ni de bordures de tableau. Dans Excel, on évite les quadrillages : on utilise des cellules fusionnées, des colonnes d'espacement et des mises en forme sans grille.
+- Pas de tableau par défaut, ni de bordures de tableau, sauf si le contenu ou la demande l'exige. Dans Excel, le quadrillage se masque si la feuille se lit comme un document (voir `references/excel.md`).
 - Pas de « carte » aux coins arrondis et à ombre portée.
 - Pas de puces à la chaîne : les listes sont numérotées ou marquées d'un signe propre au document (tiret cadratin, losange, chiffre romain).
 - Pas de logo ni de bandeau d'entreprise inventé.
