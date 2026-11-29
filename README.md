@@ -12,12 +12,27 @@
 
 ## Installation
 
-Copier le dossier `skills/atelier-documents-atypiques` dans le répertoire de skills de votre agent.
+### Claude Code (plugin, une commande)
+```
+/plugin marketplace add grayhawk225-pixel/atelier-documents-atypiques-skill
+/plugin install atelier-documents-atypiques@atelier-documents-atypiques
+```
+
+### CLI universelle (`skills.sh`)
+```bash
+npx skills add grayhawk225-pixel/atelier-documents-atypiques-skill
+```
+
+### Copie manuelle
+Copier le dossier `skills/atelier-documents-atypiques` dans le répertoire de skills de votre agent (`~/.claude/skills/`, `.cursor/skills/`, `~/.agents/skills/`, `.github/skills/`).
 
 ## Structure du dépôt
 
 ```
-skills/atelier-documents-atypiques/
+.
+├── .claude-plugin/
+│   └── marketplace.json      # installation en une commande
+└── skills/atelier-documents-atypiques/
 ├── SKILL.md
 └── references/
     ├── contexte.md

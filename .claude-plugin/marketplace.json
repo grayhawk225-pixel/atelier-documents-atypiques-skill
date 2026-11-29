@@ -1,0 +1,22 @@
+{
+  "name": "atelier-documents-atypiques",
+  "owner": {
+    "name": "Moise Onikoyamou",
+    "url": "https://github.com/grayhawk225-pixel"
+  },
+  "metadata": {
+    "description": "Documents Word, Excel, PowerPoint et PDF dont le style se deduit du sujet, pas d'un modele.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "atelier-documents-atypiques",
+      "description": "Produce distinctive Word, Excel, PowerPoint and PDF documents whose style is derived from the topic, with a no-table, no-corporate-blue default.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/atelier-documents-atypiques"
+      ]
+    }
+  ]
+}
